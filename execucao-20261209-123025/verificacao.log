@@ -1,0 +1,10 @@
+﻿receive inicial: null
+receive 1: A
+receive 2: B
+receive final: null
+formatDisk: not implemented
+bloco: 5; bytes: 512
+conteudo: Teste de bloco Silberschatz
+blocos iguais: true
+DISK: Read count: 1 Write count: 1
+
